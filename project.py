@@ -35,4 +35,3 @@ def ascii_checker():
 
 if __name__ == "__main__":
     ascii_checker()
-
